@@ -1,0 +1,16 @@
+--- Zorunlu deneme ---
+Kalem - Fiyat: 10 TL - Stok: 20
+Satis tutari: 30 TL
+3 satis sonrasi stok: 17
+5 ekleme sonrasi stok: 22
+Hata: Yetersiz stok (mevcut: 22)
+Hatali satis sonrasi stok: 22
+
+--- Ek testler ---
+Negatif fiyat -> Hata: Fiyat pozitif bir sayi olmali
+Negatif stok -> Hata: Stok 0 veya pozitif tam sayi olmali
+0 adet satis -> Hata: Satis adedi pozitif tam sayi olmali
+Stok hala: 22
+
+Kalem - Fiyat: 10 TL - Stok: 22
+Silgi - Fiyat: 5 TL - Stok: 40

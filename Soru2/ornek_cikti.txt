@@ -1,0 +1,10 @@
+--- Normal ornek ---
+Ali: 30000 TL
+Ayşe: 16000 TL
+Toplam maas: 46000 TL
+
+--- Ek testler ---
+0 saat -> Mehmet: 0 TL
+Negatif saat -> Hata: Saat negatif olamaz
+Bos ad -> Hata: Calisan adi bos olamaz
+Testler bitti.
